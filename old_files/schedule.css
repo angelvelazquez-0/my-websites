@@ -1,0 +1,42 @@
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    /* center the table */
+    margin: auto;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+td, th {
+    background-color: rgb(253, 117, 99);
+}
+
+table {
+    margin-top: 5%;
+}
+
+body {
+  background-image: url("https://krmiller.com/wp-content/uploads/2022/05/John-Hancock-HS_17.jpg"); /* The image used */
+ 
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: cover; /* Resize the background image to cover the entire container */
+}
+
+h1 {
+    color:rgb(233, 50, 26);
+    text-align: center
+}
+
+h1 {
+    padding-top: 400px;
+}
+
+h2 {
+    color:rgb(233, 50, 26);
+    text-align: center
+}
+

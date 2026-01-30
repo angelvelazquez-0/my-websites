@@ -1,0 +1,33 @@
+/* . represents a class selector in CSS */
+.city {
+    color: rgb(255, 212, 195);
+}
+
+/* # represents an ID selector in CSS */
+#london {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(247, 127, 127);
+}
+
+#paris {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(247, 161, 127);
+}
+
+#tokyo {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(247, 185, 127);
+}
+
+body {
+    background-color: rgb(252, 230, 220);
+}
+
+.city-image {
+  width: 150px;      /* Set equal width and height */
+  height: 150px;     /* Set equal width and height */
+  border-radius: 50%; /* Makes the element circular */
+}

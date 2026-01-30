@@ -1,0 +1,44 @@
+body {
+  background-image: url("https://acrisurearena.com/wp-content/uploads/2024/06/241012_Weezer_Ticketmaster_1920x1080.jpg"); /* The image used */
+ 
+  background-repeat: no-repeat; /* Do not repeat the image */
+  background-size: cover; /* Resize the background image to cover the entire container */
+}
+
+h1 {
+    color:red;
+    text-align: center
+}
+
+h1 {
+    padding-top: 25px;
+}
+
+h2 {
+    color:red;
+    text-align: center
+}
+
+p {
+    color:rgb(231, 48, 48);
+    text-align: center
+}
+
+p {
+  border: 2px solid rgba(180, 33, 33, 0.5); /* Sets border width, style, and color */
+  padding: 10px;          /* Adds space between the text and the border */
+  margin: 10px;           /* Adds space outside the border */
+  background-color:rgba(187, 29, 29, 0.5);
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    /* center the table */
+    margin: auto;
+}
+
+table {
+    background-color: red;
+}
+
