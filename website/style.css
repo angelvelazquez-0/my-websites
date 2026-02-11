@@ -52,17 +52,40 @@ table {
 
 .container {
   display: flex;
-  flex-wrap: wrap
+  flex-wrap: wrap;
 }
 
 .smallBox{
     width: 300px;
-    height: 200px;
-    margin: 20px;
-    color: white;
-    background-color: rgb(15, 83, 15);
+    height: 380px;
+    margin: 120px;
+    color: #83b872;
+    background-color: #174e07;
     flex-grow: 1;
-    border-radius: 20px
+    border-radius: 20px;
+}
+
+newsletterBox{
+    width: 30px;
+    height: 30px;
+}
+
+#newsletterImage{
+    width: 800px;
+    height: 300px;
+}
+
+main, h1{
+    color:#174e07
+}
+
+.smallBox, p{
+    padding: 4px;
+}
+
+#bigText{
+    font-size: 500%;
+    font-family: 'Times New Roman', Times, serif;
 }
 
 #home{
@@ -73,7 +96,48 @@ table {
     color: rgb(167, 216, 167);
     padding: 5px;
     border-radius: 20px;
-    border:5px solid rgb(45, 90, 34)
+    border:5px solid rgb(45, 90, 34);
+}
+
+#about{
+    width: 70%;
+    height: 700px;
+    margin: 2px;
+    background-color: rgb(58, 116, 58);
+    color: rgb(167, 216, 167);
+    padding: 5px;
+    border-radius: 20px;
+    border:5px solid rgb(45, 90, 34);
+}
+
+#aboutImage{
+    width: 2500px;
+    height: 1050px;
+    border-radius: 20px;
+}
+
+#overrideText{
+    transform: translateY(-700px);
+    color: lightgreen;
+    font-size: 250%;
+}
+
+#galleryImage1{
+    width: 367px;
+    height: 190px;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+#galleryImage2{
+    width: 577px;
+    height: 190px;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+#about, #aboutImage{
+    object-fit: cover;
 }
 
 table, th, td {
@@ -84,12 +148,12 @@ table, th, td {
 }
 
 th, td {
-    padding: 10px
+    padding: 10px;
 }
 
 th {
     background-color: darkgreen;
-    color: rgb(109, 168, 123)
+    color: rgb(109, 168, 123);
 }
 
 .imageTable {
